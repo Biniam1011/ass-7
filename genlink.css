@@ -1,0 +1,303 @@
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    header, footer {
+      background: #4CAF50;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+    main {
+      max-width: 900px;
+      margin: 20px auto;
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h2, h3 {
+      color: #4CAF50;
+    }
+/* ===============================
+📘 About GenLink Section Styling
+=============================== */
+section:first-of-type {
+  background-color: #f9fafc; /* soft background for the whole section */
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  transition: background-color 0.5s ease;
+  text-align: left;              /* ✅ Align all content to the left */
+  max-width: 900px;              /* keeps width readable */
+  margin: 20px auto;             /* centers the section on the page */
+}
+
+/* Hover effect for the section */
+section:first-of-type:hover {
+  background-color: #eaf6ff; /* light blue when hovered */
+}
+
+/* Apply background and left alignment only to the paragraph */
+section:first-of-type p {
+  background-color: #ffffff;     /* white card-style background */
+  padding: 15px 20px;
+  border-radius: 10px;
+  line-height: 1.7;
+  color: #333;
+  text-align: left;              /* ✅ Paragraph text aligned left */
+  transition: background-color 0.4s ease;
+}
+
+/* Hover animation for the paragraph */
+section:first-of-type p:hover {
+  background-color: #f0f8ff;     /* subtle light blue hover */
+}
+
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    input[type="submit"] {
+      background: #4CAF50;
+      color: white;
+      border: none;
+      margin-top: 15px;
+      padding: 10px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    input[type="submit"]:hover {
+      background: #45a049;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+    table, th, td {
+      border: 1px solid #ccc;
+      padding: 10px;
+      text-align: center;
+    }
+    th {
+      background: #4CAF50;
+      color: white;
+    }
+    img {
+      display: block;
+      margin: 10px auto;
+      max-width: 350px;
+      height: auto;
+      border-radius: 6px;
+    }
+    .dark-mode button {
+  background-color: #444;
+  color: white;
+}
+
+.faq h4 {
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+/* ===============================
+🌈 GENLINK INTERACTIVE STYLES
+=============================== */
+
+/* General layout */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+/* ===============================
+✨ HEADER ANIMATIONS
+=============================== */
+header h1 {
+  text-align: center;
+  background: linear-gradient(90deg, #007BFF, #00C897);
+  color: white;
+  padding: 20px;
+  letter-spacing: 2px;
+  animation: fadeIn 1.5s ease forwards;
+}
+
+/* Fade-in animation when page loads */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===============================
+🎨 BUTTON TRANSITIONS & EFFECTS
+=============================== */
+button,
+input[type="submit"] {
+  background-color: #007BFF;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+button:hover,
+input[type="submit"]:hover {
+  background-color: #00C897;
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 200, 151, 0.4);
+}
+
+/* ===============================
+🌀 IMAGE ANIMATION
+=============================== */
+img {
+  width: 100%;
+  max-width: 400px;
+  display: block;
+  margin: 20px auto;
+  border-radius: 12px;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+img:hover {
+  transform: scale(1.03) rotate(1deg);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.3);
+}
+
+/* ===============================
+🌟 INPUT FIELD FOCUS EFFECTS
+=============================== */
+input:focus,
+textarea:focus,
+select:focus {
+  border: 2px solid #00C897;
+  outline: none;
+  box-shadow: 0 0 8px rgba(0, 200, 151, 0.5);
+  transition: all 0.3s ease-in-out;
+}
+
+/* ===============================
+💡 FAQ ANIMATIONS (Expand/Collapse)
+=============================== */
+.faq .answer {
+  transition: max-height 0.5s ease, opacity 0.5s ease;
+  overflow: hidden;
+}
+
+.faq .answer[style*="block"] {
+  animation: slideDown 0.5s ease forwards;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===============================
+🌗 DARK MODE SMOOTH TRANSITION
+=============================== */
+.dark-mode {
+  background-color: #121212;
+  color: #f1f1f1;
+  transition: background-color 0.6s ease, color 0.6s ease;
+}
+
+/* ===============================
+🌠 FLOATING ANIMATION (Bonus)
+=============================== */
+@keyframes floating {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+header h1 {
+  animation: fadeIn 1.2s ease forwards, floating 3s ease-in-out infinite;
+}
+/* ===============================
+🎬 ANIMATED BOX STYLING
+=============================== */
+.anim-box {
+  width: 100px;
+  height: 100px;
+  background-color: #007BFF;
+  margin: 20px auto;
+  border-radius: 10px;
+  transition: transform 1s ease-in-out, background-color 1s;
+}
+
+/* Animation triggered by JS */
+.moveBox {
+  transform: translateX(200px) rotate(360deg);
+  background-color: #00C897;
+}
+
+/* ===============================
+💥 POPUP / MODAL ANIMATION
+=============================== */
+.popup {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  justify-content: center;
+  align-items: center;
+  animation: fadeOut 0.6s ease forwards;
+}
+
+.popup-content {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  width: 300px;
+  transform: scale(0.8);
+  opacity: 0;
+  animation: fadeIn 0.6s ease forwards;
+}
+
+/* When JS adds "show-popup", modal appears */
+.show-popup {
+  display: flex;
+  animation: fadeIn 0.6s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}

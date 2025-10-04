@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="genlink.css">
+  <title>Enhanced Form - GenLink</title>
+  <script src="script.js"></script>
+
+  
+</head>
+<body>
+
+<style>
+/* Dark mode styling */
+.dark-mode {
+  background-color: #222;
+  color: white;
+}
+.dark-mode a {
+  color: yellow !important;
+}
+</style>
+
+<header>
+  <h1>GenLink</h1>
+</header>
+
+<main>
+  
+  <section>
+    <h2>About GenLink</h2>
+    <p>GenLink is a platform that fosters mentorship, collaboration, and knowledge sharing across generations. Join us to connect, learn, and grow together.It is an innovative digital platform designed to bridge the gap between generations by fostering meaningful connections, knowledge sharing, and collaboration. It serves as a dynamic space where students, educators, professionals and experienced elders come together to exchange ideas, mentor one another and contribute to a continuous cycle of learning and growth. GenLink empowers users through forums, mentorship programs, educational resources and real-time opportunities making it a hub for personal development, academic advancement, and cultural preservation. By linking generations GenLink strengthens communities and ensures that wisdom, innovation and experience are accessible across all age groups.
+    </p>
+  </section>
+
+  
+  <section>
+    <h3>Registration Form</h3>
+    <form autocomplete="on">
+      
+      <label for="fullname">Full Name:</label>
+      <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required autocomplete="name">
+
+      
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="example@email.com" required autocomplete="email">
+
+  
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password" placeholder="Create a strong password" required pattern=".{6,}" title="Password must be at least 6 characters">
+
+     
+      <label for="age">Age:</label>
+      <input type="number" id="age" name="age" min="18" max="99" required placeholder="Enter your age">
+
+     
+      <label for="dob">Date of Birth:</label>
+      <input type="date" id="dob" name="dob" required>
+
+      <label>Gender:</label>
+      <input type="radio" id="male" name="gender" value="Male" required> Male
+      <input type="radio" id="female" name="gender" value="Female"> Female
+      <input type="radio" id="other" name="gender" value="Other"> Other
+
+      <label>Areas of Interest:</label>
+      <input type="checkbox" name="interest" value="Knowledge Sharing"> Knowledge Sharing
+      <input type="checkbox" name="interest" value="Mentorship"> Mentorship
+      <input type="checkbox" name="interest" value="Forums"> Forums
+      <input type="checkbox" name="interest" value="Events"> Events & Opportunities
+
+      <label for="profile">Upload Profile Picture:</label>
+      <input type="file" id="profile" name="profile" accept="image/*">
+
+      <label for="country">Country:</label>
+      <select id="country" name="country" required>
+        <option value="" disabled selected>Select your country</option>
+        <option value="Ethiopia">Ethiopia</option>
+        <option value="Kenya">Kenya</option>
+        <option value="USA">USA</option>
+        <option value="Canada">Canada</option>
+      </select>
+
+      <label for="bio">Short Bio:</label>
+      <textarea id="bio" name="bio" rows="4" placeholder="Write a short bio about yourself..." required></textarea>
+<!--example-->
+      <label for="referral">Referral Code:</label>
+      <input type="text" id="referral" name="referral" value="GEN2025" readonly>
+
+      <input type="submit" value="Register">
+    </form>
+  </section>
+  <section>
+    <h3>Platform Preview</h3>
+    <img src="genlink.jpg" alt="GenLink Preview">
+  </section>
+
+  <section>
+    <h3>Current Members</h3>
+    <table>
+      <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Role</th>
+      </tr>
+      <tr>
+        <td>Biniam Alemayehu</td>
+        <td>atbiniam12@gmail.com</td>
+        <td>Mentor</td>
+      </tr>
+      <tr>
+        <td>Alemayehu Biniam</td>
+        <td>binPLP11@gmail.com</td>
+        <td>Mentee</td>
+      </tr>
+    </table>
+  </section>
+
+</main>
+
+<footer>
+  <p>Visit our GitHub Repository:
+    <a href="https://google.com" target="_blank" style="color:white; text-decoration:underline;">Click Here</a>
+  </p>
+</footer>
+
+</body>
+</html>
